@@ -38,7 +38,7 @@ st.write(
 # -------------------------------------------------
 
 
-df = pd.read_excel(r"C:\Users\gahal\OneDrive\Desktop\flipkart project\Flipkart_Customer_Segmentation_Dataset_100000.xlsx")
+df = pd.read_excel("Flipkart_Customer_Segmentation_Dataset_100000.xlsx")
 
 
 
